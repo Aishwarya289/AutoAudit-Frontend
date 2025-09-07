@@ -5,6 +5,11 @@
 // - adjust scaling to suit card system 
 // - link to filtered view of scan results on click of category
 
+//To render this component:
+//import ComplianceChart from './components/ComplianceChart';
+//<ComplianceChart /> 
+
+
 import React, { useRef, useEffect } from 'react';
 
 // Import and register minumum required components from library
